@@ -80,7 +80,7 @@ export const howIWork: WorkingStyle[] = [
     icon: Puzzle,
     title: "Problem solving first",
     description:
-      "I break a problem down to its root cause before writing a single line — reproduce it, isolate it, then fix the cause, not the symptom. That is how NEXUS X, my from-scratch database engine, passed 45 out of 45 verification tests.",
+      "I break a problem down to its root cause before writing a single line — reproduce it, isolate it, then fix the cause, not the symptom. That is how The Sunway Limited Chatbot's per-client data isolation passed 15 out of 15 tests before it ever went live.",
   },
   {
     icon: Brain,
