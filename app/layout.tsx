@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 export const metadata: Metadata = {
   title: metadata_.title,
   description: metadata_.description,
-  metadataBase: new URL("https://jisan-personal-brand.vercel.app"),
+  metadataBase: new URL("https://www.jisanalbanna.me"),
   openGraph: {
     title: metadata_.title,
     description: metadata_.description,

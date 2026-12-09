@@ -54,7 +54,7 @@ export const caseStudies: CaseStudy[] = [
     resultLabel: "verified medicine listings live",
     description:
       "A medicine e-commerce platform for Bangladesh serving retail customers and pharmacy shop owners, with bulk ordering and zone-based courier charges.",
-    href: "https://rq-pharma.vercel.app/",
+    href: "https://rqpharma.jisanalbanna.me/",
   },
   {
     name: "The Sunway Limited Chatbot",
@@ -62,7 +62,7 @@ export const caseStudies: CaseStudy[] = [
     resultLabel: "isolation tests passed, live Messenger reply",
     description:
       "A SaaS chatbot platform where each business gets a bot trained only on its own data. Phase 1 and the live Messenger webhook are deployed and working.",
-    href: "https://sunway-limited-chatbot.vercel.app/",
+    href: "https://chatbot.jisanalbanna.me/",
   },
   {
     name: "Dawatnama",
@@ -70,7 +70,7 @@ export const caseStudies: CaseStudy[] = [
     resultLabel: "original invitation templates live",
     description:
       "A digital invitation service with original wedding and event templates, live client customisation and clear pricing from ৳500 — no copied designs.",
-    href: "https://dawatnama-jisan-ab.vercel.app/",
+    href: "https://dawatnama.jisanalbanna.me/",
   },
 ];
 

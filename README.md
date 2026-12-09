@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jisan Al Banna — Personal Portfolio
 
-## Getting Started
+The personal portfolio and personal-brand website of **Jisan Al Banna**, CSE undergraduate at AIUB (Dhaka, Bangladesh) and aspiring software engineer, building products under **The Sun Way Ltd.**
 
-First, run the development server:
+**Live:** https://jisanalbanna.me
+
+## What this site is
+
+A fast, static Next.js site that presents my work the way a client or recruiter actually reads it: services, real case studies of live products, measurable results, and a direct way to contact me.
+
+- **Hero** — who I am, what I build, with my real profile photo and an Open Graph image
+- **Services** — the three kinds of work I take on
+- **Case Studies** — RQ Pharma (medicine e-commerce, 1,188+ verified medicines), The Sunway Limited Chatbot (Facebook Page chatbot SaaS), and Dawatnama (digital invitation service, 18 templates) — each linking to the live product on its own subdomain of jisanalbanna.me
+- **Results** — counted-up stats from the live products
+- **Contact** — a pre-filled email CTA (no booking system yet, so no fake booking link)
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js (App Router) |
+| Language | TypeScript (strict) |
+| Styling | Tailwind CSS v4 (theme tokens, no hard-coded colours in components) |
+| Animation | Framer Motion, respecting `prefers-reduced-motion` |
+| Icons | lucide-react |
+| Fonts | Inter + Plus Jakarta Sans via `next/font` |
+| Hosting | Vercel (Hobby), auto-deploy on push to `main` |
+| Domain | jisanalbanna.me (apex redirects to www) |
+
+All copy lives in typed data files (`/data/site.ts`, `/data/home.ts`) — components contain no hard-coded text. Dependency versions are pinned exactly in `package.json`.
+
+## Frontend / Backend / Database
+
+| Layer | Done? | Notes |
+|---|---|---|
+| Frontend | Yes | Next.js App Router, React server + client components, Tailwind v4 theme |
+| Backend | No | Not needed — the page is fully static; the CTA is a pre-filled `mailto:` link |
+| Database | No | Content is typed data files edited in code; no user data is collected |
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Production build: `npm run build` (passes clean, with `tsc --noEmit` and ESLint at 0 errors).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## My live products
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **The Sunway Limited Chatbot** — https://chatbot.jisanalbanna.me
+- **RQ Pharma** — https://rqpharma.jisanalbanna.me
+- **Dawatnama** — https://dawatnama.jisanalbanna.me
+- **QALB (prayer tracker)** — https://qalb.jisanalbanna.me
+- **Live Location** — https://live.jisanalbanna.me
+- More on my GitHub profile: https://github.com/JisanAB
 
-## Learn More
+## Contact
 
-To learn more about Next.js, take a look at the following resources:
+- Email — jisanbanna@gmail.com
+- LinkedIn — https://www.linkedin.com/in/jisan-al-banna-167b04247/
+- GitHub — https://github.com/JisanAB
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2026 The Sun Way Ltd. — All Rights Reserved

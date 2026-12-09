@@ -40,9 +40,9 @@ export const site = {
     {
       title: "Live Products",
       links: [
-        { label: "RQ Pharma", href: "https://rq-pharma.vercel.app/" },
-        { label: "Dawatnama", href: "https://dawatnama-jisan-ab.vercel.app/" },
-        { label: "The Sunway Limited Chatbot", href: "https://sunway-limited-chatbot.vercel.app/" },
+        { label: "RQ Pharma", href: "https://rqpharma.jisanalbanna.me/" },
+        { label: "Dawatnama", href: "https://dawatnama.jisanalbanna.me/" },
+        { label: "The Sunway Limited Chatbot", href: "https://chatbot.jisanalbanna.me/" },
       ],
     },
   ],
