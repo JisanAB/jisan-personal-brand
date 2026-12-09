@@ -7,6 +7,8 @@ import { hero } from "@/data/home";
 import { site } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import SplitText from "@/components/reactbits/SplitText";
+import ShinyText from "@/components/reactbits/ShinyText";
 
 export function Hero() {
   const reduce = useReducedMotion();
@@ -29,11 +31,19 @@ export function Hero() {
             </p>
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-1.5 text-xs font-semibold text-primary">
               <span className="h-2 w-2 rounded-full bg-primary" aria-hidden />
-              {hero.eyebrow}
+              <ShinyText text={hero.eyebrow} color="#047857" shineColor="#34d399" speed={2.5} delay={2.2} shineWidth={30} softness={1} />
             </p>
-            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-6xl">
-              {hero.headline}
-            </h1>
+            <SplitText
+              tag="h1"
+              text={hero.headline}
+              className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-6xl"
+              splitType="words"
+              effect="rise"
+              trigger="load"
+              textAlign="left"
+              delay={70}
+              duration={0.9}
+            />
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{hero.subtext}</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button href={site.cta.href}>

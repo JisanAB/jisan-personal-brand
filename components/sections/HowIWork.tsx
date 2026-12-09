@@ -8,7 +8,7 @@ import { Card } from "@/components/ui/Card";
 export function HowIWork() {
   const reduce = useReducedMotion();
   return (
-    <Section id="how-i-work" no="04" eyebrow="How I work" title="How I think, research and deliver" className="bg-background">
+    <Section id="how-i-work" no="04" eyebrow="How I work" title="How I think, research and deliver" animateTitle className="bg-background">
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {howIWork.map((item, i) => {
           const Icon = item.icon;
