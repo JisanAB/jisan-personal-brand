@@ -1,4 +1,4 @@
-import { Code2, MessagesSquare, ShoppingCart, type LucideIcon } from "lucide-react";
+import { Brain, CalendarCheck, Compass, Code2, MessagesSquare, Puzzle, Search, ShoppingCart, type LucideIcon } from "lucide-react";
 
 export const hero = {
   eyebrow: "Open to internships & freelance web projects",
@@ -71,6 +71,40 @@ export const caseStudies: CaseStudy[] = [
     description:
       "A digital invitation service with original wedding and event templates, live client customisation and clear pricing from ৳500 — no copied designs.",
     href: "https://dawatnama.jisanalbanna.me/",
+  },
+];
+
+export type WorkingStyle = { icon: LucideIcon; title: string; description: string };
+export const howIWork: WorkingStyle[] = [
+  {
+    icon: Puzzle,
+    title: "Problem solving first",
+    description:
+      "I break a problem down to its root cause before writing a single line — reproduce it, isolate it, then fix the cause, not the symptom. That is how NEXUS X, my from-scratch database engine, passed 45 out of 45 verification tests.",
+  },
+  {
+    icon: Brain,
+    title: "Deep thinking, my own ideas",
+    description:
+      "I plan before I build: goals, flow, data and risks are thought through first, and the solutions are my own — Dawatnama's 18 invitation templates are original designs, not copies of anyone else's work.",
+  },
+  {
+    icon: Search,
+    title: "Deep research before claims",
+    description:
+      "I check sources instead of guessing. RQ Pharma's catalogue is 1,188 medicines verified one by one, and every delivery charge on it comes from the couriers' real published rates — if I state a number, I have checked it.",
+  },
+  {
+    icon: CalendarCheck,
+    title: "Deadlines are commitments",
+    description:
+      "I plan backwards from the deadline and ship in verifiable stages, so progress is visible long before the final day. Every product on this page was finished and deployed live — none of them is a half-done demo.",
+  },
+  {
+    icon: Compass,
+    title: "Proactive, not reactive",
+    description:
+      "I flag risks and suggest the next step before you have to ask — a missing domain, a verification blocker, a better route. When you give me a task, you get it carried through to done, not handed back half-finished.",
   },
 ];
 
