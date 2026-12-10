@@ -53,13 +53,13 @@ Open http://localhost:3000. Production build: `npm run build` (passes clean, wit
 - **Dawatnama** — https://dawatnama.jisanalbanna.me
 - **QALB (prayer tracker)** — https://qalb.jisanalbanna.me
 - **Live Location** — https://live.jisanalbanna.me
-- More on my GitHub profile: https://github.com/JisanAB
+- More on my GitHub profile: https://github.com/jisanalbanna
 
 ## Contact
 
 - Email — jisanbanna@gmail.com
 - LinkedIn — https://www.linkedin.com/in/jisan-al-banna-167b04247/
-- GitHub — https://github.com/JisanAB
+- GitHub — https://github.com/jisanalbanna
 
 ---
 

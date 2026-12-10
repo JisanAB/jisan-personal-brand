@@ -24,7 +24,7 @@ export const site = {
     { label: "Contact", href: "#contact" },
   ],
   socials: [
-    { label: "GitHub", href: "https://github.com/JisanAB" },
+    { label: "GitHub", href: "https://github.com/jisanalbanna" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jisan-al-banna-167b04247/" },
     { label: "Email", href: "mailto:jisanbanna@gmail.com" },
   ],
