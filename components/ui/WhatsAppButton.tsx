@@ -30,7 +30,7 @@ export function WhatsAppButton() {
 
   useEffect(() => {
     const ref = new URLSearchParams(window.location.search).get("ref");
-    if (ref && MESSAGES[ref]) {
+    if (ref && Object.hasOwn(MESSAGES, ref)) {
       setHref(whatsappHref(MESSAGES[ref]));
     }
   }, []);
