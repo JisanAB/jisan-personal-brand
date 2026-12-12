@@ -7,6 +7,8 @@ export const site = {
   university: "American International University-Bangladesh (AIUB)",
   graduation: "Expected graduation: Q1 2028",
   email: "jisanbanna@gmail.com",
+  // Supplied by Jisan to publish for client contact (2026-12-12).
+  whatsapp: "https://wa.me/8801714233535",
   audience: "Startup founders, local businesses and internship recruiters",
   tone: "Confident, friendly, no jargon",
   // No booking system exists yet, so the primary CTA opens a pre-filled email.
@@ -27,6 +29,7 @@ export const site = {
     { label: "GitHub", href: "https://github.com/jisanalbanna" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jisan-al-banna-167b04247/" },
     { label: "Email", href: "mailto:jisanbanna@gmail.com" },
+    { label: "WhatsApp", href: "https://wa.me/8801714233535" },
   ],
   footerGroups: [
     {
