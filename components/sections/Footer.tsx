@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { CurrentYear } from "@/components/ui/CurrentYear";
 
 // lucide-react no longer ships brand icons, so socials use clear text marks.
-const socialMarks = { GitHub: "GH", LinkedIn: "IN", Email: "@" } as const;
+const socialMarks = { GitHub: "GH", LinkedIn: "IN", Email: "@", WhatsApp: "WA" } as const;
 
 export function Footer() {
   return (
